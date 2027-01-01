@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+*.zip
+*.pdf
+/course-data/
+/runs/
+/instances/
+/answers.csv
+/*.csv
