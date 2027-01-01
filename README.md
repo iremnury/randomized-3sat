@@ -43,4 +43,3 @@ python3 experiments.py --data-dir course-data --output-dir runs/first
 
 İremnur Yıldız and Yiğit Özel · Boğaziçi University · CMPE 300 · Fall 2026
 
-İremnur implemented the shared random walk, both randomized solvers and Experiments 2 and 3. Yiğit worked on deterministic search and the phase-transition experiment. The small example formulas and unit tests were added after submission.
